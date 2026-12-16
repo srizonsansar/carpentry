@@ -19,4 +19,87 @@
         color: $color-green-dark;
         padding-bottom: 40px;
     }
+    &__timeline{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        &:before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: calc(50% - 1px);
+            width: 2px;
+            height: 100%;
+            background-color: $color-green-dark;
+            opacity: .25;
+        }
+        &__item{
+            position: relative;
+            &:before{
+                content: "";
+                position: absolute;
+                top: calc(50% - 4px);
+                left: calc(50% - 4px);
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background-color: $color-red;
+            }
+            .timelineCard{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: center;
+                &__picture{
+                    position: relative;
+                    width: 45%;
+                    height: 200px;
+                    border-radius: 20px;
+                    overflow: hidden;
+                    img{
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        object-fit: cover;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+                &__content{
+                    width: 45%;
+                    &__date{
+                        display: flex;
+                        padding-bottom: 5px;
+                        span{
+                            background-color: $color-green-dark;
+                            color: $color-white;
+                            font-weight: $fw-sBold;
+                            font-size: 14px;
+                            padding: 5px 18px;
+                            border-radius: 6px;
+                        }
+                    }
+                    &__title{
+                        font-size: 28px;
+                        padding: 10px 0 8px;
+                    }
+                    &__text{
+                        line-height: 1.5;
+                    }
+                }
+            }
+            &:nth-child(2n+2){
+                .timelineCard{
+                    flex-direction: row-reverse;
+                    text-align: right;
+                    &__content{
+                        &__date{
+                            justify-content: flex-end;
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
