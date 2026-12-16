@@ -1,6 +1,12 @@
+import InnerIntro from "../Layouts/InnerIntro";
+
 const BlogPage = () => {
     return (
-        <div>Blog Page</div>
+        <>
+        
+            <InnerIntro pageName="Blog List" titleText="Latest woodwork blogs and insights" pageURL="/blog" />
+
+        </>
     )
 }
 

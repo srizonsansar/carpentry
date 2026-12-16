@@ -1,6 +1,14 @@
+import InnerIntro from "../Layouts/InnerIntro"
+
 const ProjectsPage = () => {
     return (
-        <div>ProjectsPage</div>
+        
+        <>
+        
+            <InnerIntro pageName="Projects" titleText="What we delivered to our potential clients" pageURL="/projects" />
+
+        </>
+        
     )
 }
 

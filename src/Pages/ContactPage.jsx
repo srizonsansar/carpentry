@@ -1,6 +1,12 @@
+import InnerIntro from "../Layouts/InnerIntro";
+
 const ContactPage = () => {
     return (
-        <div>ContactPage</div>
+        <>
+
+            <InnerIntro pageName="Contact Us" titleText="Let's turn your questions into action" pageURL="/contact-us" />
+
+        </>
     )
 }
 

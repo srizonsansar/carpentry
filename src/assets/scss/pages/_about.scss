@@ -1,0 +1,22 @@
+@use '../settings/variables' as *;
+@use '../settings/objects' as *;
+@use 'sass:color';
+
+// Company History
+.companyHistory{
+    background-color: $color-yellow-light;
+    padding: 100px 0;
+    .container{
+        @extend %container;
+    }
+    &__patch{
+        @extend %patch;
+        justify-content: center;
+    }
+    &__title{
+        text-align: center;
+        font-size: 44px;
+        color: $color-green-dark;
+        padding-bottom: 40px;
+    }
+}

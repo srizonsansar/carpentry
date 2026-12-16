@@ -1,6 +1,8 @@
 import SVGSprite from "./SVGSrite";
 import { Route, Routes } from "react-router-dom";
 
+import ScrollTop from "./Components/ScrollTop";
+
 import Header from "./Layouts/Header";
 import Footer from "./Layouts/Footer";
 
@@ -19,6 +21,8 @@ const App = () => {
         <>
 
             <SVGSprite />
+
+            <ScrollTop />
         
             <Header />
 
