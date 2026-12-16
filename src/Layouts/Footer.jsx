@@ -63,7 +63,11 @@ const Footer = () => {
                             <ul>
                                 {SocialMedia.map( (item, index) => (
                                     <li key={index}>
-                                        <a href={item.link} target="_blank">{item.word}</a>
+                                        <a href={item.link} target="_blank">
+                                            <svg className="icon">
+                                                <use xlinkHref={`#icon-${item.icon}`}></use>
+                                            </svg>
+                                        </a>
                                     </li>
                                 ))}
                             </ul>
@@ -85,7 +89,7 @@ const Footer = () => {
 
             <LegalMentions showPopup={showPopup} setShowPopup={setShowPopup} />
 
-            <CookiesPopup />
+            <CookiesPopup showPopup={showPopup} setShowPopup={setShowPopup} />
 
         </>
     )
@@ -123,16 +127,43 @@ const LegalMentions = ({showPopup, setShowPopup}) => {
     )
 }
 
-const CookiesPopup = () => {
-    return(
-        <div className="cookiesBox">
-            <p>This website uses cookies (also third-party cookies) to provide you a better navigation experience. By closing this banner, scrolling this page or by clicking any of its elements, you agree to the use of cookies.</p>
+const CookiesPopup = ({ setShowPopup }) => {
+    const [cookieStatus, setCookieStatus] = useState('hidden');
+
+    useEffect(() => {
+        const expiryTime = localStorage.getItem('cookieNoticeExpiry');
+        
+        // Show the banner if there is no expiry saved, or if the current time has passed the expiry
+        if (!expiryTime || Date.now() > Number(expiryTime)) {
+            localStorage.removeItem('cookieNoticeExpiry'); // Clean up expired key
+            setCookieStatus('visible');
+        }
+    }, []);
+
+    const hideCookieNotice = () => {
+        // 24 hours in milliseconds: 24 * 60 * 60 * 1000 = 86400000
+        const twentyFourHours = 24 * 60 * 60 * 1000;
+        const expiryTimestamp = Date.now() + twentyFourHours;
+
+        localStorage.setItem('cookieNoticeExpiry', expiryTimestamp.toString());
+        setCookieStatus('hidden');
+    };
+
+    return (
+        <div className={`cookiesBox ${cookieStatus === 'hidden' ? 'hidden' : ''}`}>
+            <p>
+                This website uses cookies (also third-party cookies) to provide you a better navigation experience. By closing this banner, scrolling this page or by clicking any of its elements, you agree to the use of cookies.
+            </p>
             <div className="cookiesBox__btns">
-                <span className="cookiesBox__btns__link">Close</span>
-                <span className="cookiesBox__btns__link">More Information</span>
+                <span onClick={hideCookieNotice} className="cookiesBox__btns__link">
+                    Close
+                </span>
+                <span onClick={() => setShowPopup('privacy')} className="cookiesBox__btns__link">
+                    More Information
+                </span>
             </div>
         </div>
-    )
-}
+    );
+};
 
 export default Footer;

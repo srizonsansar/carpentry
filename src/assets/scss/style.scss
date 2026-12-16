@@ -1,6 +1,9 @@
 // Settings
 @use './settings/settings';
 
+// General
+@use './blocks/general';
+
 // Blocks
 @use './blocks/header';
 @use './blocks/footer';

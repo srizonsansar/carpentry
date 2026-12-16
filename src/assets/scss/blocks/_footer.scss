@@ -98,14 +98,16 @@
                         display: flex;
                         align-items: center;
                         justify-content: center;
-                        font-size: 16px;
-                        color: $color-white;
-                        font-weight: $fw-sBold;
                         width: 40px;
                         height: 40px;
                         border-radius: 50%;
                         background-color: color.scale($color-white, $alpha: -80%);
                         transition: background-color $time-fast;
+                        .icon{
+                            width: 16px;
+                            height: 16px;
+                            fill: $color-white;
+                        }
                         &:hover{
                             background-color: $color-red;
                         }

@@ -1,6 +1,8 @@
+import SVGSprite from "./SVGSrite";
+import { Route, Routes } from "react-router-dom";
+
 import Header from "./Layouts/Header";
 import Footer from "./Layouts/Footer";
-import { Route, Routes } from "react-router-dom";
 
 import HomePage from "./Pages/HomePage";
 import AboutPage from "./Pages/AboutPage";
@@ -9,11 +11,14 @@ import ProjectsPage from "./Pages/ProjectsPage";
 import BlogPage from "./Pages/BlogPage";
 import ContactPage from "./Pages/ContactPage";
 import GetQuotePage from "./Pages/GetQuotePage";
+import PageNotFound from "./Pages/PageNotFound";
 
 const App = () => {
 
     return(
         <>
+
+            <SVGSprite />
         
             <Header />
 
@@ -27,6 +32,7 @@ const App = () => {
                     <Route path="/blog" element={<BlogPage />} />
                     <Route path="/contact-us" element={<ContactPage />} />
                     <Route path="/get-quote" element={<GetQuotePage />} />
+                    <Route path="*" element={<PageNotFound />} />
                 </Routes>
 
             </main>

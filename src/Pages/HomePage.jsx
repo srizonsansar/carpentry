@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { BusinessDetails, TrustPoints, WhyUsPoints } from "../BasicData";
+import { BusinessDetails, TrustPoints, WhyUsPoints, ServicesItems } from "../BasicData";
 import { useState } from "react";
 
 const HomePage = () => {
@@ -167,16 +167,49 @@ const TrustBlock = () => {
 }
 
 const SVCListHome = () => {
+    
     const items = Array.from({ length: 10 });
     const marqueeItems = items.map((_, i) => (
         <span key={i}>Services</span>
     ));
+
+    const [activeId, setActiveId] = useState(1)
+
     return (
         <section className="svcListHome">
             <div className="svcListHome__marquee">
                 <div className="svcListHome__track">
                     {marqueeItems}
                     {marqueeItems}
+                </div>
+            </div>
+            <div className="container">
+                <div className="svcListItemsHome">
+                    {ServicesItems.map( (item) => (
+                        <div onClick={() => setActiveId(item.id)} key={item.id} className={`svcListItemsHome__item ${activeId == item.id ? 'active' : ''}`}>
+                            <div className="svcCardHome">
+                                <div className="svcCardHome__top">
+                                    <div className="svcCardHome__logo">
+                                        <img src="https://projects.devnava.com/projects-media/carpentry/logo-white.png" alt={BusinessDetails.name} />
+                                    </div>
+                                    <div className="svcCardHome__name">{item.title}</div>
+                                    <div className="svcCardHome__arrow">
+                                        <svg className="icon">
+                                            <use xlinkHref="#icon-arrow-down"></use>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div className="svcCardHome__bottom">
+                                    <p className="svcCardHome__bottom__text">About the Service</p>
+                                    <div className="svcCardHome__bottom__midBlock">
+                                        <img src={item.image} alt={item.title} />
+                                        <p>{item.short_desc}</p>
+                                    </div>
+                                    <p className="svcCardHome__bottom__id">00{item.id}</p>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
                 </div>
             </div>
         </section>

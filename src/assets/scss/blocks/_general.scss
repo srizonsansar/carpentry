@@ -1,0 +1,35 @@
+@use '../settings/variables' as *;
+@use '../settings/objects' as *;
+@use 'sass:color';
+
+// Page 404
+.page404{
+    background-color: $color-yellow-light;
+    padding: 120px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    h1{
+        color: $color-red;
+        font-size: 200px;
+        margin-top: -20px;
+        span{
+            color: $color-green-dark;
+        }
+    }
+    h2{
+        font-size: 40px;
+        margin: -20px 0 20px;
+    }
+    p{
+        text-align: center;
+        padding-bottom: 30px;
+    }
+    a{
+        @extend %button;
+        @extend %button-red;
+        &:hover{
+            @extend %button-green;
+        }
+    }
+}
