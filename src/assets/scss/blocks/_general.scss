@@ -208,6 +208,7 @@
 // Testimonials Page
 .TestimonialsListPage{
     padding: 100px 0;
+    background-color: $color-yellow-light2;
     .container{
         @extend %container;
     }
@@ -224,6 +225,7 @@
                 align-items: center;
                 gap: 50px;
                 border-radius: 20px;
+                background-color: $color-white;
                 box-shadow: 0 0 15px color.scale($color-black, $alpha: -90%);
                 &:before{
                     content: "\"";
