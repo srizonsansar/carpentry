@@ -4,7 +4,7 @@ const ContactPage = () => {
     return (
         <>
 
-            <InnerIntro pageName="Contact Us" titleText="Let's turn your questions into action" pageURL="/contact-us" />
+            <InnerIntro pageName="Contact Us" titleText="Let's turn your questions into action" />
 
         </>
     )

@@ -204,3 +204,74 @@
         }
     }
 }
+
+// Testimonials Page
+.TestimonialsListPage{
+    padding: 100px 0;
+    .container{
+        @extend %container;
+    }
+    &__list{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        &__item{
+            .testimonialsCard{
+                position: relative;
+                padding: 60px 40px;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 50px;
+                border-radius: 20px;
+                box-shadow: 0 0 15px color.scale($color-black, $alpha: -90%);
+                &:before{
+                    content: "\"";
+                    position: absolute;
+                    top: 0;
+                    right: 50px;
+                    font-size: 120px;
+                    opacity: .15;
+                }
+                &__content{
+                    flex: 1;
+                    p{
+                        line-height: 1.5;
+                        &:last-child{
+                            margin-top: 12px;
+                        }
+                    }
+                }
+                &__data{
+                    width: 250px;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                    img{
+                        width: 72px;
+                        height: 72px;
+                        border-radius: 10px;
+                        margin-bottom: 5px;
+                    }
+                    &__name{
+                        font-weight: $fw-sBold;
+                    }
+                    &__company{
+                        font-size: 14px;
+                        opacity: .8;
+                    }
+                }
+            }
+            &:nth-child(2n+2){
+                .testimonialsCard{
+                    flex-direction: row-reverse;
+                    &:before{
+                        right: auto;
+                        left: 60px;
+                    }
+                }
+            }
+        }
+    }
+}

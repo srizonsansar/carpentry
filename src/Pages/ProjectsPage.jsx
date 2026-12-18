@@ -5,7 +5,7 @@ const ProjectsPage = () => {
         
         <>
         
-            <InnerIntro pageName="Projects" titleText="What we delivered to our potential clients" pageURL="/projects" />
+            <InnerIntro pageName="Projects" titleText="What we delivered to our potential clients" />
 
         </>
         

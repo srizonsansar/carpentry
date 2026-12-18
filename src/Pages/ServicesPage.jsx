@@ -4,7 +4,7 @@ const ServicesPage = () => {
     return (
         <>
         
-            <InnerIntro pageName="Services" titleText="What we offer to our potential clients" pageURL="/services" />
+            <InnerIntro pageName="Services" titleText="What we offer to our potential clients" />
 
         </>
     )

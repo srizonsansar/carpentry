@@ -86,3 +86,107 @@ export const ServicesItems = [
         short_desc: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate deserunt neque natus vitae earum excepturi nam dolor suscipit consequuntur molestiae?"
     },
 ]
+
+
+export const TestimonialsContent = [
+    {
+        id: 1,
+        name: "Yasoda Karki",
+        company: "Drammen University, Norway",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt fugit perspiciatis dolor quam possimus eligendi consequuntur dolorum assumenda molestias! Atque cum a, rem odit nihil accusantium, repellendus velit!",
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus officiis odio distinctio deleniti quidem reiciendis, natus obcaecati quibusdam. Similique facilis nulla ea et nam."
+        ]
+    },
+    {
+        id: 2,
+        name: "Kabita Shrestha",
+        company: "Lorry Restaurant, Norway",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim repellendus hic maxime magnam amet sunt, magni itaque. Optio!",
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi quas velit quos laboriosam, quod voluptatem est nam distinctio sint ex."
+        ]
+    },
+    {
+        id: 3,
+        name: "Samjhana Subedi",
+        company: "Gaun-Ghar Restaurant, Nepal",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nobis magnam corrupti voluptatibus consequuntur recusandae veniam aliquam nostrum officia! Debitis minus labore adipisci et at?",
+            "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos ea vero vitae architecto officia, quod corrupti, libero reiciendis nostrum veritatis blanditiis perferendis non nihil?"
+        ]
+    },
+    {
+        id: 4,
+        name: "Pooja Timilsina",
+        company: "Hardrock Restaurant, Lisbon",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellat cumque ratione laudantium, saepe rerum eaque totam sunt sit fugiat?",
+            "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum dicta commodi qui distinctio inventore provident corrupti nemo beatae debitis sunt."
+        ]
+    },
+    {
+        id: 5,
+        name: "Niti Shah",
+        company: "Fashion Club, Nepal",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt qui provident porro, similique natus dolor molestiae eveniet, impedit neque harum architecto enim debitis autem.",
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem voluptate architecto unde magni nostrum illo quaerat maiores, perspiciatis quis consectetur sit hic in omnis iusto quasi non quam."
+        ]
+    },
+    {
+        id: 6,
+        name: "Yasoda Karki",
+        company: "Drammen University, Norway",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt fugit perspiciatis dolor quam possimus eligendi consequuntur dolorum assumenda molestias! Atque cum a, rem odit nihil accusantium, repellendus velit!",
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus officiis odio distinctio deleniti quidem reiciendis, natus obcaecati quibusdam. Similique facilis nulla ea et nam."
+        ]
+    },
+    {
+        id: 7,
+        name: "Kabita Shrestha",
+        company: "Lorry Restaurant, Norway",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim repellendus hic maxime magnam amet sunt, magni itaque. Optio!",
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi quas velit quos laboriosam, quod voluptatem est nam distinctio sint ex."
+        ]
+    },
+    {
+        id: 8,
+        name: "Samjhana Subedi",
+        company: "Gaun-Ghar Restaurant, Nepal",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nobis magnam corrupti voluptatibus consequuntur recusandae veniam aliquam nostrum officia! Debitis minus labore adipisci et at?",
+            "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eos ea vero vitae architecto officia, quod corrupti, libero reiciendis nostrum veritatis blanditiis perferendis non nihil?"
+        ]
+    },
+    {
+        id: 9,
+        name: "Pooja Timilsina",
+        company: "Hardrock Restaurant, Lisbon",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio repellat cumque ratione laudantium, saepe rerum eaque totam sunt sit fugiat?",
+            "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum dicta commodi qui distinctio inventore provident corrupti nemo beatae debitis sunt."
+        ]
+    },
+    {
+        id: 10,
+        name: "Niti Shah",
+        company: "Fashion Club, Nepal",
+        photo: "https://projects.devnava.com/projects-media/carpentry/testimonials.jpg",
+        message: [
+            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt qui provident porro, similique natus dolor molestiae eveniet, impedit neque harum architecto enim debitis autem.",
+            "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Exercitationem voluptate architecto unde magni nostrum illo quaerat maiores, perspiciatis quis consectetur sit hic in omnis iusto quasi non quam."
+        ]
+    }
+]

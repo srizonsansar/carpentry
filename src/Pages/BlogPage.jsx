@@ -4,7 +4,7 @@ const BlogPage = () => {
     return (
         <>
         
-            <InnerIntro pageName="Blog List" titleText="Latest woodwork blogs and insights" pageURL="/blog" />
+            <InnerIntro pageName="Blog List" titleText="Latest woodwork blogs and insights" />
 
         </>
     )

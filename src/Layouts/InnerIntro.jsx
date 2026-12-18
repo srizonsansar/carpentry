@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { BusinessDetails } from "../BasicData";
 
-const InnerIntro = ({pageName, titleText, pageURL}) => {
+const InnerIntro = ({pageName, titleText}) => {
 
     return(
 
@@ -12,7 +12,7 @@ const InnerIntro = ({pageName, titleText, pageURL}) => {
             <div className="innerIntro__content">
                 <div className="innerIntro__pageName">{pageName}</div>
                 <h1 className="innerIntro__title">{titleText}</h1>
-                <div className="innerIntro__breadcrumb">Home <span>//</span> <Link to={pageURL}>{pageName}</Link></div>
+                <div className="innerIntro__breadcrumb"><Link to={"/"}>Home</Link> <span>//</span> {pageName}</div>
             </div>
         </section>
 
