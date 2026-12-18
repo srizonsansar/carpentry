@@ -103,3 +103,244 @@
         }
     }
 }
+
+//Video Block
+.aboutVideo{
+    position: relative;
+    width: 100%;
+    height: 750px;
+    &__banner{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity $time-fast;
+        &.visible{
+            opacity: 1;
+            pointer-events: all;
+        }
+        picture{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            img{
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+        &__playIcon{
+            position: absolute;
+            top: calc(50% - 60px);
+            left: calc(50% - 60px);
+            z-index: 1;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-color: $color-red;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border-color $time-fast, background-color $time-fast;
+            .icon{
+                width: 60px;
+                height: 60px;
+                fill: $color-white;
+            }
+            &:hover{
+                background-color: $color-green-dark;
+                border-color: $color-white;
+            }
+        }
+    }
+    &__video{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity $time-fast;
+        &.active{
+            opacity: 1;
+            z-index: 1;
+        }
+        &__cross{
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            z-index: 1;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: $color-red;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid $color-white;
+            cursor: pointer;
+            transition: background-color $time-fast;
+            .icon{
+                width: 16px;
+                height: 16px;
+                fill: $color-white;
+                transition: transform $time-fast;
+            }
+            &:hover{
+                background-color: $color-green-dark;
+                .icon{
+                    transform: rotate(90deg);
+                }
+            }
+        }
+        video{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+    }
+}
+
+// Testimonials
+.testimonialsList{
+    position: relative;
+    background-color: $color-yellow-light2;
+    padding: 100px 0;
+    &:before{
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 50%;
+        background-color: $color-red;
+    }
+    .container{
+        @extend %container;
+        position: relative;
+        text-align: center;
+    }
+    &__content{
+        position: relative;
+        width: 100%;
+        max-width: 1000px;
+        margin: 0 auto;
+        background-color: $color-white;
+        padding: 60px 80px;
+        border-radius: 20px;
+        &:before{
+            content: "\"";
+            position: absolute;
+            top: 0;
+            left: 50px;
+            font-size: 200px;
+            opacity: .1;
+        }
+    }
+    &__title{
+        font-size: 32px;
+        opacity: .9;
+    }
+    &__titleSub{
+        font-family: $font;
+        opacity: .8;
+        font-size: 16px;
+        padding: 8px 0 50px;
+    }
+    &__list{
+        position: relative;
+        z-index: 1;
+        &__item{
+            display: none;
+            &.active{
+                display: block;
+            }
+            p{
+                padding-bottom: 20px;
+                line-height: 1.5;
+            }
+            .people{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 12px;
+                padding-top: 12px;
+                img{
+                    width: 60px;
+                    height: 60px;
+                    object-fit: cover;
+                    border-radius: 50%;
+                }
+                .data{
+                    text-align: left;
+                    .name{
+                        font-size: 16px;
+                        font-weight: $fw-sBold;
+                    }
+                    .company{
+                        opacity: .6;
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+    }
+    &__dots{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        padding-top: 40px;
+        &__item{
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            cursor: pointer;
+            background-color: $color-yellow-light3;
+            transition: background-color $time-fast;
+            &.active{
+                background-color: $color-red;
+            }
+        }
+    }
+    &__btn{
+        display: flex;
+        justify-content: center;
+        padding-top: 50px;
+        &__link{
+            @extend %button;
+            @extend %button-white;
+            font-weight: $fw-sBold;
+            &:hover{
+                @extend %button-green;
+            }
+        }
+    }
+    .svcList{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding-top: 50px;
+        &__item{
+            border: 1px solid $color-white;
+            border-radius: 999px;
+            color: $color-white;
+            font-size: 16px;
+            font-weight: $fw-medium;
+            padding: 10px 28px;
+            background-color: color.scale($color-white, $alpha: -85%);
+        }
+    }
+}

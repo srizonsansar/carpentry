@@ -14,6 +14,8 @@ import BlogPage from "./Pages/BlogPage";
 import ContactPage from "./Pages/ContactPage";
 import GetQuotePage from "./Pages/GetQuotePage";
 import PageNotFound from "./Pages/PageNotFound";
+import TeamPage from "./Pages/TeamPage";
+import TestimonialsPage from "./Pages/TestimonialsPage";
 
 const App = () => {
 
@@ -36,6 +38,8 @@ const App = () => {
                     <Route path="/blog" element={<BlogPage />} />
                     <Route path="/contact-us" element={<ContactPage />} />
                     <Route path="/get-quote" element={<GetQuotePage />} />
+                    <Route path="/team" element={<TeamPage />} />
+                    <Route path="/testimonials" element={<TestimonialsPage />} />
                     <Route path="*" element={<PageNotFound />} />
                 </Routes>
 

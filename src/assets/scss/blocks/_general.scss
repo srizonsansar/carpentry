@@ -99,3 +99,108 @@
         }
     }
 }
+
+// Team Members
+.teamList{
+    background-color: $color-yellow-light;
+    padding: 100px 0;
+    .container{
+        @extend %container;
+    }
+    &__patch{
+        @extend %patch;
+        justify-content: center;
+    }
+    &__title{
+        text-align: center;
+        font-size: 40px;
+        color: $color-green-dark;
+        padding: 10px 0 35px;
+    }
+    &__list{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0 -15px;
+        &__item{
+            width: calc(25% - 30px);
+            margin: 0 15px 30px;
+            .teamCard{
+                border-radius: 12px;
+                height: 100%;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                box-shadow: 0 0 10px color.scale($color-black, $alpha: -90%);
+                &__pic{
+                    width: 100%;
+                    height: 260px;
+                    img{
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                    }
+                }
+                &__content{
+                    background-color: $color-white;
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    padding: 20px;
+                    h3{
+                        font-size: 28px;
+                        padding-bottom: 5px;
+                    }
+                    p{
+                        opacity: .75;
+                    }
+                    ul{
+                        padding-top: 15px;
+                        display: flex;
+                        flex-wrap: wrap;
+                        justify-content: center;
+                        gap: 10px;
+                        li{
+                            a{
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                width: 42px;
+                                height: 42px;
+                                border-radius: 50%;
+                                border: 1px solid $color-green-dark;
+                                transition: border-color $time-fast, background-color $time-fast;
+                                .icon{
+                                    width: 16px;
+                                    height: 16px;
+                                    fill: $color-green-dark;
+                                    transition: fill $time-fast;
+                                }
+                                &:hover{
+                                    border-color: transparent;
+                                    background-color: $color-red;
+                                    .icon{
+                                        fill: $color-white;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &__btn{
+        display: flex;
+        justify-content: center;
+        padding-top: 10px;
+        &__link{
+            @extend %button;
+            @extend %button-red;
+            &:hover{
+                @extend %button-green;
+            }
+        }
+    }
+}
