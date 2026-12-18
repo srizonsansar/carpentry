@@ -344,3 +344,119 @@
         }
     }
 }
+
+// FAQ on About Page
+.faqAbout{
+    background-color: $color-yellow-light;
+    padding: 100px 0;
+    .container{
+        @extend %container;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 100px;
+    }
+    &__left{
+        width: 30%;
+    }
+    &__patch{
+        @extend %patch;
+    }
+    &__title{
+        font-size: 40px;
+        padding-bottom: 40px;
+    }
+    &__question{
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background-color: $color-red;
+        color: $color-white;
+        font-size: 160px;
+        font-family: $font-title;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        line-height: 1;
+        opacity: .1;
+    }
+    &__right{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        &__item{
+            .faqCard{
+                background-color: $color-white;
+                border-radius: 10px;
+                overflow: hidden;
+                &__questionRow{
+                    display: flex;
+                    align-items: center;
+                    gap: 32px;
+                    padding: 20px;
+                    cursor: pointer;
+                    &__question{
+                        flex: 1;
+                        font-size: 20px;
+                        opacity: .8;
+                        color: $color-green-dark;
+                        padding-top: 3px;
+                        transition: color $time-fast;
+                    }
+                    &__plus{
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 50%;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transform: rotate(45deg);
+                        background-color: $color-green-dark;
+                        transition: background-color $time-fast, transform $time-fast;
+                        .icon{
+                            width: 12px;
+                            height: 12px;
+                            fill: $color-white;
+                        }
+                    }
+                    &:hover{
+                        .faqCard{
+                            &__questionRow{
+                                &__question{
+                                    color: $color-red;
+                                }
+                                &__plus{
+                                    background-color: $color-red;
+                                }
+                            }
+                        }
+                    }
+                    &.active{
+                        .faqCard{
+                            &__questionRow{
+                                &__question{
+                                    color: $color-red;
+                                }
+                                &__plus{
+                                    transform: rotate(0deg);
+                                    background-color: $color-red;
+                                }
+                            }
+                        }
+                    }
+                }
+                &__answer{
+                    padding: 20px;
+                    border-top: 1px solid $color-yellow-light3;
+                    display: none;
+                    &.visible{
+                        display: block;
+                    }
+                    p{
+                        line-height: 1.5;
+                    }
+                }
+            }
+        }
+    }
+}
